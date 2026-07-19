@@ -1,0 +1,37 @@
+PASS	health	HTTP 200
+PASS	frontend	HTTP 200
+PASS	unauthenticated-protected-api	HTTP 401
+PASS	invalid-token	HTTP 401
+PASS	wrong-password	HTTP 401
+PASS	login-employee	HTTP 200
+PASS	login-manager	HTTP 200
+PASS	login-buyer	HTTP 200
+PASS	login-procurement_manager	HTTP 200
+PASS	login-warehouse	HTTP 200
+PASS	reject-zero-quantity	HTTP 400
+PASS	reject-missing-product	HTTP 400
+PASS	create-request	HTTP 200
+PASS	submit-request	HTTP 200
+PASS	employee-cannot-approve	HTTP 403
+PASS	department-approve	HTTP 200
+PASS	duplicate-department-approve	HTTP 409
+PASS	procurement-approve	HTTP 200
+PASS	reject-missing-supplier	HTTP 400
+PASS	create-selected-quotation	HTTP 200
+PASS	generate-order	HTTP 200
+PASS	reject-duplicate-order	HTTP 409
+PASS	confirm-order	HTTP 200
+PASS	order-detail	HTTP 200
+PASS	partial-receipt	HTTP 200
+PASS	reject-over-receipt	HTTP 400
+PASS	complete-receipt	HTTP 200
+PASS	reject-receipt-after-complete	HTTP 409
+PASS	request-detail-completed	HTTP 200
+PASS	request-status	COMPLETED
+PASS	create-reject-case	HTTP 200
+PASS	submit-reject-case	HTTP 200
+PASS	department-reject	HTTP 200
+PASS	reject-status	REJECTED
+PASS	dashboard	HTTP 200
+PASS	dashboard-total	24000
+SUMMARY	PASS=36	REQUEST_ID=1	ORDER_ID=1

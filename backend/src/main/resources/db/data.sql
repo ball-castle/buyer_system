@@ -1,0 +1,7 @@
+SET NAMES utf8mb4;
+INSERT INTO department(name,manager_username) VALUES ('信息技术部','manager'),('采购部','procurement_manager'),('财务部','finance'),('仓储部','warehouse');
+INSERT INTO app_user(username,password,display_name,department_id) VALUES ('admin','{noop}Admin@123','系统管理员',1),('employee','{noop}Admin@123','张员工',1),('manager','{noop}Admin@123','李经理',1),('buyer','{noop}Admin@123','王采购',2),('procurement_manager','{noop}Admin@123','赵采购经理',2),('finance','{noop}Admin@123','钱财务',3),('warehouse','{noop}Admin@123','孙仓管',4);
+INSERT INTO role(code,name,data_scope) VALUES ('SYSTEM_ADMIN','系统管理员','ALL'),('EMPLOYEE','员工','SELF'),('DEPARTMENT_MANAGER','部门经理','DEPARTMENT'),('PROCUREMENT_STAFF','采购员','ALL'),('PROCUREMENT_MANAGER','采购经理','ALL'),('FINANCE','财务','ALL'),('WAREHOUSE','仓库','ALL');
+INSERT INTO user_role VALUES (1,1),(2,2),(3,3),(4,4),(5,5),(6,6),(7,7);
+INSERT INTO product(code,name,category,unit,reference_price,specification,brand,current_stock,safety_stock) VALUES ('P-001','ThinkPad 笔记本','IT设备','台',6800,'i7/16G/512G','Lenovo',12,3),('P-002','A4打印纸','办公用品','箱',180,'70g/500张','晨光',30,10),('P-003','显示器','IT设备','台',1200,'27寸 2K','Dell',8,2);
+INSERT INTO supplier(code,name,contact_name,phone,grade,credit_score,history_amount,on_time_rate,quality_rate) VALUES ('S-001','北京数码供应商','陈先生','13800000001','A',96,120000,98,99),('S-002','上海办公供应商','周女士','13800000002','A',94,88000,96,98),('S-003','华南电子供应商','吴先生','13800000003','B',89,50000,92,96);

@@ -1,0 +1,10 @@
+health HTTP 200 {"code":200,"message":"success","data":{"status":"UP","database":1}}
+openapi HTTP 200 bytes=7449
+frontend HTTP 200 bytes=167
+login HTTP 200 roles=EMPLOYEE
+protected-requests HTTP 200
+tables=18
+completed_requests=1
+received_orders=1
+receipts=2
+total_amount=24000.00

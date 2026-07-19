@@ -1,0 +1,4 @@
+NAME                      IMAGE                   COMMAND                  SERVICE    CREATED         STATUS                   PORTS
+buyer_system-backend-1    buyer_system-backend    "java -jar app.jar"      backend    4 seconds ago   Up 1 second              0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp
+buyer_system-frontend-1   buyer_system-frontend   "/docker-entrypoint.…"   frontend   3 seconds ago   Up 1 second              0.0.0.0:5173->80/tcp, [::]:5173->80/tcp
+buyer_system-mysql-1      mysql:8.4               "docker-entrypoint.s…"   mysql      2 minutes ago   Up 2 minutes (healthy)   0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp

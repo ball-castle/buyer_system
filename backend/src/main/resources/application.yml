@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: procurement-platform
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  jackson:
+    default-property-inclusion: non_null
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+app:
+  jwt-secret: "${JWT_SECRET:change-this-to-a-very-long-development-secret-key-32bytes}"

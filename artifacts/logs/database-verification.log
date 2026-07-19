@@ -1,0 +1,15 @@
+table_count=18
+admin:1
+employee:1
+manager:1
+buyer:1
+procurement_manager:1
+finance:1
+warehouse:1
+products=3
+suppliers=3
+request_index=applicant_id:applicant_id
+request_index=idx_request_status_dept:status,department_id
+request_index=PRIMARY:id
+request_index=request_no:request_no
+product_name_hex=5468696E6B50616420E7AC94E8AEB0E69CAC

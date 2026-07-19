@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: "jdbc:mysql://localhost:3306/procurement?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai"
+    username: procurement
+    password: procurement123

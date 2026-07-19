@@ -1,0 +1,132 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.04kB 0.0s done
+#1 DONE 0.0s
+
+#2 [backend internal] load build definition from Dockerfile
+#2 transferring dockerfile: 385B 0.0s done
+#2 DONE 0.0s
+
+#3 [frontend internal] load build definition from Dockerfile
+#3 transferring dockerfile: 307B 0.0s done
+#3 DONE 0.1s
+
+#4 [frontend internal] load metadata for dockerproxy.net/library/nginx:alpine
+#4 DONE 1.4s
+
+#5 [frontend internal] load metadata for dockerproxy.net/library/node:22-alpine
+#5 DONE 1.5s
+
+#6 [frontend internal] load .dockerignore
+#6 transferring context: 78B done
+#6 DONE 0.0s
+
+#7 [backend internal] load metadata for dockerproxy.net/library/eclipse-temurin:21-jre
+#7 DONE 1.6s
+
+#8 [frontend internal] load build context
+#8 transferring context: 375B done
+#8 DONE 0.0s
+
+#9 [frontend build 1/6] FROM dockerproxy.net/library/node:22-alpine@sha256:16e22a550f3863206a3f701448c45f7912c6896a62de43add43bb9c86130c3e2
+#9 resolve dockerproxy.net/library/node:22-alpine@sha256:16e22a550f3863206a3f701448c45f7912c6896a62de43add43bb9c86130c3e2 0.1s done
+#9 DONE 0.1s
+
+#10 [frontend stage-1 1/3] FROM dockerproxy.net/library/nginx:alpine@sha256:54f2a904c251d5a34adf545a72d32515a15e08418dae0266e23be2e18c66fefa
+#10 resolve dockerproxy.net/library/nginx:alpine@sha256:54f2a904c251d5a34adf545a72d32515a15e08418dae0266e23be2e18c66fefa 0.1s done
+#10 DONE 0.1s
+
+#11 [frontend build 4/6] RUN npm install
+#11 CACHED
+
+#12 [frontend build 5/6] COPY . .
+#12 CACHED
+
+#13 [frontend build 2/6] WORKDIR /app
+#13 CACHED
+
+#14 [frontend stage-1 2/3] COPY --from=build /app/dist /usr/share/nginx/html
+#14 CACHED
+
+#15 [frontend build 3/6] COPY package.json .
+#15 CACHED
+
+#16 [frontend build 6/6] RUN npm run build
+#16 CACHED
+
+#17 [frontend stage-1 3/3] COPY nginx.conf /etc/nginx/conf.d/default.conf
+#17 CACHED
+
+#18 [frontend] exporting to image
+#18 exporting layers done
+#18 exporting manifest sha256:89be595711e974141c8d8b635e3c33e8bf6eaf9da3c0663c52fa5c725113d016 done
+#18 exporting config sha256:e61dd114cc075d572cbef7acbb245f5121a85bc5ab2c48f9d8ec0808138943c4 done
+#18 exporting attestation manifest sha256:cdb698adf72a7df22266d7b1b985de3dbe726c61e6b253d0cb85f333389a460e
+#18 exporting attestation manifest sha256:cdb698adf72a7df22266d7b1b985de3dbe726c61e6b253d0cb85f333389a460e 0.0s done
+#18 exporting manifest list sha256:94212a0066ad1d626db6a0670e69ee019fccdf85c1c90c047464c3d5a6fd0dce 0.0s done
+#18 naming to docker.io/library/buyer_system-frontend:latest done
+#18 unpacking to docker.io/library/buyer_system-frontend:latest 0.0s done
+#18 DONE 0.2s
+
+#19 [backend internal] load metadata for dockerproxy.net/library/maven:3.9-eclipse-temurin-21
+#19 DONE 1.9s
+
+#20 [backend internal] load .dockerignore
+#20 transferring context: 71B done
+#20 DONE 0.0s
+
+#21 [backend internal] load build context
+#21 DONE 0.0s
+
+#22 [frontend] resolving provenance for metadata file
+#22 DONE 0.0s
+
+#23 [backend stage-1 1/3] FROM dockerproxy.net/library/eclipse-temurin:21-jre@sha256:d2b9f8f12212cadcfdf889461531784e8fd097feade954d65b31ee7a71c473ec
+#23 resolve dockerproxy.net/library/eclipse-temurin:21-jre@sha256:d2b9f8f12212cadcfdf889461531784e8fd097feade954d65b31ee7a71c473ec 0.1s done
+#23 DONE 0.1s
+
+#24 [backend build 1/6] FROM dockerproxy.net/library/maven:3.9-eclipse-temurin-21@sha256:2b4496088e7b80ae10a8c9f74e574ea21380325a006ec684532ad6bad5bc7273
+#24 resolve dockerproxy.net/library/maven:3.9-eclipse-temurin-21@sha256:2b4496088e7b80ae10a8c9f74e574ea21380325a006ec684532ad6bad5bc7273 0.1s done
+#24 DONE 0.1s
+
+#21 [backend internal] load build context
+#21 transferring context: 3.08kB 0.0s done
+#21 DONE 0.0s
+
+#25 [backend build 2/6] WORKDIR /app
+#25 CACHED
+
+#26 [backend build 3/6] COPY pom.xml .
+#26 CACHED
+
+#27 [backend build 4/6] RUN mvn -q dependency:go-offline
+#27 CACHED
+
+#28 [backend build 5/6] COPY src src
+#28 DONE 0.1s
+
+#29 [backend build 6/6] RUN mvn -q -DskipTests package
+#29 DONE 12.8s
+
+#30 [backend stage-1 2/3] WORKDIR /app
+#30 CACHED
+
+#31 [backend stage-1 3/3] COPY --from=build /app/target/procurement-1.0.0.jar app.jar
+#31 DONE 0.7s
+
+#32 [backend] exporting to image
+#32 exporting layers
+#32 exporting layers 2.5s done
+#32 exporting manifest sha256:f90becb42df7c430b8eb222493963473d79ea564fa46b0f7fbb1a02a7ebc26ba 0.0s done
+#32 exporting config sha256:5f336dfbbc0ad25080cf72c80da21ebc63a3753551b0e9d28f74d63443c5ac3f 0.0s done
+#32 exporting attestation manifest sha256:faebfc055229ac0849afec64371a338f67bbe376bcbfe08146934f6739882e05 0.1s done
+#32 exporting manifest list sha256:bcef22b9c6e1e8fe57de09edf95d45198c400a2cbec8306d50be61ee33da235b
+#32 exporting manifest list sha256:bcef22b9c6e1e8fe57de09edf95d45198c400a2cbec8306d50be61ee33da235b 0.0s done
+#32 naming to docker.io/library/buyer_system-backend:latest done
+#32 unpacking to docker.io/library/buyer_system-backend:latest
+#32 unpacking to docker.io/library/buyer_system-backend:latest 0.5s done
+#32 DONE 3.1s
+
+#33 [backend] resolving provenance for metadata file
+#33 DONE 0.0s
+ buyer_system-frontend  Built
+ buyer_system-backend  Built

@@ -1,0 +1,16 @@
+com\resume\procurement\ProcurementController$Decision.class
+com\resume\procurement\Api.class
+com\resume\procurement\Security.class
+com\resume\procurement\AuthController$Login.class
+com\resume\procurement\ExceptionHandler.class
+com\resume\procurement\ProcurementController$Item.class
+com\resume\procurement\ProcurementController$RequestIn.class
+com\resume\procurement\ProcurementController$Quote.class
+com\resume\procurement\ProcurementController.class
+com\resume\procurement\Security$JwtFilter.class
+com\resume\procurement\ProcurementController$ReceiptIn.class
+com\resume\procurement\Application.class
+com\resume\procurement\AuthController.class
+com\resume\procurement\DashboardController.class
+com\resume\procurement\ProcurementController$ReceiptLine.class
+com\resume\procurement\ApiException.class
